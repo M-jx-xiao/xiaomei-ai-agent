@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+pypdf
+chromadb
+sentence-transformers
+python-dotenv
+pymysql
+cryptography

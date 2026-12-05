@@ -1,0 +1,22 @@
+# 密钥与环境变量（绝对禁止上传！）
+.env
+*.env
+
+# 本地虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 本地向量库、数据库与运行日志
+chroma_db/
+mall.db
+*.db
+*.log
+result.txt
+
+# 编辑器配置与临时练习脚本
+.idea/
+.vscode/
+practice.py
+test_mysql.py
