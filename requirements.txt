@@ -7,3 +7,5 @@ sentence-transformers
 python-dotenv
 pymysql
 cryptography
+requests
+mcp
